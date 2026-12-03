@@ -1,0 +1,10 @@
+# Private history and generated outputs
+.local/
+dist/
+outputs/
+__pycache__/
+*.py[cod]
+*.log
+.env
+.DS_Store
+Thumbs.db

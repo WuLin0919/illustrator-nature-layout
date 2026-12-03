@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80mm" height="50mm" viewBox="0 0 226.772 141.732">
+  <rect width="226.772" height="141.732" fill="white"/>
+  <path d="M25 15 V115 H210" fill="none" stroke="black" stroke-width="0.5"/>
+  <path d="M25 105 L60 95 L95 72 L130 60 L165 35 L205 20" fill="none" stroke="#4894c3" stroke-width="0.75"/>
+  <text x="35" y="28" font-family="Arial" font-size="6">Synthetic example A</text>
+  <text x="70" y="132" font-family="Arial" font-size="6">Illustrative coordinates</text>
+</svg>

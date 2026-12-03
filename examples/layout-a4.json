@@ -1,0 +1,13 @@
+{
+  "outputDir": "../outputs/demo-a4",
+  "name": "SyntheticA4",
+  "widthMm": 297,
+  "heightMm": 210,
+  "previewPpi": 600,
+  "panels": [
+    {"file": "panel-a.svg", "label": "a", "xMm": 50, "yMm": 35, "widthMm": 88, "heightMm": 62},
+    {"file": "panel-b.svg", "label": "b", "xMm": 142, "yMm": 35, "widthMm": 88, "heightMm": 62},
+    {"file": "panel-b.svg", "label": "c", "xMm": 50, "yMm": 101, "widthMm": 88, "heightMm": 62},
+    {"file": "panel-a.svg", "label": "d", "xMm": 142, "yMm": 101, "widthMm": 88, "heightMm": 62}
+  ]
+}

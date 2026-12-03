@@ -1,0 +1,4 @@
+interface:
+  display_name: "Illustrator Nature 组图"
+  short_description: "使用 Illustrator 对已有 SVG 科研子图进行 Nature 风格排版与可编辑导出"
+  default_prompt: "使用 $illustrator-nature-layout，将已有 SVG 在 Adobe Illustrator 中组图，按 Nature 规范排版、检查并导出。"
